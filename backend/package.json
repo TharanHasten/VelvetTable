@@ -1,0 +1,35 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "VelvetTable",
+  "keywords": [
+    "table",
+    "booking",
+    "restaurants"
+  ],
+  "homepage": "https://github.com/TharanHasten/VelvetTable#readme",
+  "bugs": {
+    "url": "https://github.com/TharanHasten/VelvetTable/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TharanHasten/VelvetTable.git"
+  },
+  "license": "ISC",
+  "author": "Varun Tharan",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node ",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "prettier": "^3.8.1"
+  }
+}
